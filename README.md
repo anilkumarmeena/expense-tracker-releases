@@ -1,4 +1,4 @@
-# 💸 Expense Tracker
+# <img src="assets/logo.svg" width="44" height="44" alt="" align="top"> Expense Tracker
 
 > **Every rupee from every bank SMS and alert email, in one clean, encrypted list on your own devices.** No server, no account, no ads, no tracking.
 
@@ -8,7 +8,7 @@
 
 | | Platform | Get it |
 |---|---|---|
-| 💻 | **Mac** (Apple silicon, macOS 13+) | [**Download ExpenseTracker.dmg**](https://github.com/anilkumarmeena/expense-tracker-releases/releases/latest/download/ExpenseTracker.dmg). Signed and notarised by Apple; updates itself |
+| 💻 | **Mac** (Intel and Apple silicon, macOS 13+) | [**Download ExpenseTracker.dmg**](https://github.com/anilkumarmeena/expense-tracker-releases/releases/latest/download/ExpenseTracker.dmg). Signed and notarised by Apple; updates itself |
 | 📱 | **iPhone** | App Store: coming soon |
 | 🤖 | **Android** | Google Play: coming soon |
 

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Master logo, full-bleed (iPhone, Play, Google, website). Every other icon is made from these files by scripts/icons. -->
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C6EF5"/><stop offset="1" stop-color="#3442B8"/></linearGradient></defs>
+  <rect width="1024" height="1024" rx="230" fill="url(#g)"/>
+  <g transform="rotate(-90 512 512)" fill="none" stroke-width="120"><circle cx="512" cy="512" r="290" stroke="#FCC419" stroke-dasharray="751 2000"/><circle cx="512" cy="512" r="290" stroke="#20C997" stroke-dasharray="0 791 526 2000"/><circle cx="512" cy="512" r="290" stroke="#FF8787" stroke-dasharray="0 1357 488 2000"/></g><g transform="translate(344 344) scale(14)" fill="none" stroke="#fff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5h10M7 10h10M9 5c4 0 4 5 0 5H7l7 9"/></g>
+</svg>
