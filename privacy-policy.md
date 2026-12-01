@@ -2,7 +2,7 @@
 
 > **In one line: your financial data never reaches us.** Expense Tracker reads your bank messages on your own devices, keeps them in an encrypted database there, and has no server, no account, no analytics and no ads.
 
-*Last updated: 29 November 2026*
+*Last updated: 1 December 2026*
 
 ---
 
@@ -38,13 +38,18 @@ The app only contacts these services, and only for the reason given:
 
 ## Gmail and Google user data
 
-If you connect Gmail, the app asks Google for **read-only** access (`gmail.readonly`). It uses that access **only** to find bank, card and wallet alert emails and turn them into transactions **on your device**.
+If you connect Gmail, the app asks Google for **read-only** access (`gmail.readonly`) and uses it **only** to turn your bank, card, wallet and investment alert emails into transactions **on your device**.
 
-Expense Tracker's use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the **Limited Use** requirements:
+| | What happens to Google user data |
+|---|---|
+| 📥 **Access** | The app searches your mailbox only for mail from a fixed list of bank, card, wallet and investment senders. For those emails it reads the sender, subject, date, message ID, the text of the message and the names of any attachments (not their contents). It never reads other mail, contacts or settings, and never sends, changes, labels or deletes mail |
+| ⚙️ **Use** | Only to show you your own transactions (amount, merchant, account, date), and the alert each one came from. Nothing else: no advertising, no profiling, no credit or lending decisions |
+| 🔁 **Sharing** | **None.** Emails go straight from Google to your device. They're never sent to the developer or any third party, never sold, and never read by a human. The only copy that leaves the device is to **your own paired devices**, directly over your own Wi-Fi and end-to-end encrypted |
+| 🔒 **Protection** | Downloaded over HTTPS, stored only in the app's encrypted database (SQLCipher, AES-256) whose key is kept in your device's Keychain or Keystore. The Google sign-in token is stored in the same Keychain or Keystore |
+| 🗓️ **Retention and deletion** | Emails and the transactions made from them stay on your device until you delete them. **Disconnect Gmail** (Health → Gmail → Disconnect) revokes the app's access with Google and deletes the sign-in token; **Delete all data** (Settings → Your data) erases every stored email and transaction and the database key. Uninstalling the app on a phone does the same |
+| 🤖 **AI and machine learning** | Google user data is **never** used to develop, improve or train AI or machine-learning models, and is never sent to any AI service. Emails are understood by fixed, on-device rules |
 
-- Gmail data is used only for the feature you see: listing your own transactions.
-- It is **never** transferred to the developer or anyone else, used for advertising, sold, or read by a human.
-- You can disconnect at any time (**Health → Gmail → Disconnect**). This revokes the app's access with Google and deletes the stored sign-in from your device.
+Expense Tracker's use and transfer of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the **Limited Use** requirements.
 
 ## Your control
 
