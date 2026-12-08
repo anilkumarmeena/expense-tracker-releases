@@ -13,7 +13,7 @@
 | 📨 **Bank SMS** (Android: the SMS inbox · iPhone: messages you hand over through a Shortcuts automation · Mac: the Messages app) | Messages from **business senders** such as `VM-HDFCBK`. Messages from people are skipped | **Only into the encrypted database on that device** |
 | 📧 **Gmail** (optional, only if you connect it) | Bank, card, wallet and UPI-app alert emails, **read-only** | Straight from Google to your device. Never to us |
 | 🍎 **Apple Mail** (Mac only, optional) | Bank, card, wallet and UPI-app alert emails already on your Mac | Only into the encrypted database on your Mac |
-| 📲 **UPI app files** (optional) | Statements you download from a UPI app (PhonePe, Paytm, Google Pay, BHIM) and receipt screenshots, **only the files you pick**. Screenshot text is read by the device's own text recognition (Apple Vision) | Only into the encrypted database on that device |
+| 📲 **UPI app files** (optional) | Statements you download from a UPI app (PhonePe, Paytm, Google Pay, BHIM) and receipt screenshots, **only the files you pick**. Screenshot text is read on the device by its own text recognition (Apple Vision on Mac and iPhone; Google's on-device text recognition on Android) | Only into the encrypted database on that device |
 | ✍️ **What you enter** | Your name, budgets, categories, notes, fixes | Only into the encrypted database |
 
 **We collect nothing.** No personal data, financial data, usage data, crash reports, device identifiers or location is ever sent to the developer or to any third party.
